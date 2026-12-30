@@ -132,9 +132,15 @@ b {
   margin-top: 7px;
   color: var(--a);
 }
-.cv h3:first-of-type {
-  color: #d6c3ff;
-}
+.cv article h3 { margin-bottom: 6px; }
+.cv article li { margin: 0.45em 0; color: #cdccd7; }
+#education { list-style: none; padding: 0; }
+#education li { display: grid; grid-template-columns: 9rem 1fr; gap: 0.4rem; padding: 1rem 0; color: #cdccd7; }
+#education li + li { border-top: 1px solid #33313f; }
+#education strong { color: #f6f5fc; }
+#education time { color: var(--a); font: 14px/1.8 monospace; }
+@media(max-width: 540px){ #education li { grid-template-columns: 1fr; gap: 0; } }
+@media print { #education time, #education strong, #education li, .cv article li { color: black; } }
 .art {
   position: fixed;
   inset: 0;

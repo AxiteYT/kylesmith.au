@@ -8,15 +8,11 @@ import urllib.request
 from html import escape
 from http.client import HTTPException
 from pathlib import Path
-from xml.sax.saxutils import escape as xml
 
 import markdown
 import yaml
-from docx import Document
-from docx.shared import Mm, Pt, RGBColor
-from reportlab.lib.pagesizes import A4
-from reportlab.lib.styles import ParagraphStyle
-from reportlab.platypus import Paragraph, SimpleDocTemplate
+
+from resume import downloads, web
 
 out = Path("dist")
 content = Path("content")
@@ -88,67 +84,10 @@ def projects():
 
 def resume():
     source = (content / "resume.yaml").read_bytes()
-    version = hashlib.sha256(source).hexdigest()[:12]
-    doc = Document()
-    doc.core_properties.author = "Kyle Smith"
-    doc.core_properties.comments = ""
-    sec = doc.sections[0]
-    sec.page_width = Mm(210)
-    sec.page_height = Mm(297)
-    sec.top_margin = sec.bottom_margin = sec.left_margin = sec.right_margin = Mm(15)
-    styles = {
-        "h1": (28, 0),
-        "address": (11, 2),
-        "p": (11, 5),
-        "h2": (16, 10),
-        "h3": (12, 7),
-    }
-    blocks = []
-    html = back
-    for row in yaml.safe_load(source):
-        ((tag, t),) = row.items()
-        size, gap = styles[tag]
-        bold = tag.startswith("h")
-        color = "563590" if tag in ("address", "h2") else "171722"
-        p = doc.add_paragraph()
-        fmt = p.paragraph_format
-        fmt.space_before = Pt(gap)
-        fmt.space_after = Pt(0)
-        fmt.line_spacing = 1.0
-        fmt.keep_with_next = bold
-        font = p.add_run(t).font
-        font.name = "Calibri"
-        font.size = Pt(size)
-        font.bold = bold
-        font.color.rgb = RGBColor.from_string(color)
-        style = ParagraphStyle(
-            tag,
-            fontName="Helvetica-Bold" if bold else "Helvetica",
-            fontSize=size,
-            leading=size * 1.25,
-            spaceBefore=gap,
-            textColor="#" + color,
-            keepWithNext=bold,
-        )
-        blocks.append(Paragraph(xml(t), style))
-        text = escape(t)
-        if tag == "address":
-            role, email, _ = text.split("  |  ")
-            text = f'{role} · <a href="mailto:{email}">{email}</a>'
-        if tag == "h3" and "  |  " in text:
-            text = text.replace("  |  ", "<span>") + "</span>"
-        html += f"<{tag}>{text}</{tag}>"
-    doc.save(out / "Kyle-Smith-Resume.docx")
-    SimpleDocTemplate(
-        str(out / "Kyle-Smith-Resume.pdf"),
-        pagesize=A4,
-        title="Kyle Smith | Résumé",
-        author="Kyle Smith",
-        leftMargin=40,
-        rightMargin=40,
-        topMargin=39,
-        bottomMargin=39,
-    ).build(blocks)
+    version = hashlib.sha256(source + Path("resume.py").read_bytes()).hexdigest()[:12]
+    data = yaml.safe_load(source)
+    html = back + web(data)
+    downloads(data, out)
     html += f'<footer><a class="btn" download href="/Kyle-Smith-Resume.pdf?v={version}">Download PDF ↓</a><a download href="/Kyle-Smith-Resume.docx?v={version}">Download Word (.docx) ↓</a></footer>'
     page(
         "resume", "Kyle Smith — Résumé", f'<body class="cv"><main>{html}</main></body>'

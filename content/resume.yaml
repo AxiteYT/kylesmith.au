@@ -1,31 +1,59 @@
-- h1: Kyle Smith
-- address: IT professional  |  kyle@kylesmith.au  |  kylesmith.au
-- p: I have over eight years of experience in IT support and infrastructure. I work directly with
-    staff to resolve issues, automate recurring tasks and write guides that help the next person
-    solve them faster.
-- h2: Experience
-- h3: Senior IT Officer, OPC  |  June 2026 to present
-- p: I provide Level 1 and 2 support across cloud and on-premises systems. I troubleshoot device
-    and network issues, configure laptops and mobile devices, and manage accounts and access permissions.
-- p: I maintain business applications, including older platforms, and document fixes and update procedures.
-    I work with vendors and colleagues to resolve incidents and plan upgrades around staff needs.
-- h3: IT operations and infrastructure  |  November 2018 to 2026
-- p: I started with equipment rollouts and staff training and progressed to Senior ICT Operations
-    Officer. My work included executive support, server administration and endpoint management.
-- p: I wrote and deployed over 180 PowerShell scripts. One cut account setup from over two hours
-    to about two minutes by coordinating Active Directory, Exchange and SharePoint. I also led the
-    Zendesk rollout.
-- p: I built Windows environments with Intune and Configuration Manager, automated application patching,
-    introduced iOS policies and reviewed controls against the Essential Eight.
-- p: I upgraded domain controllers from Windows Server 2012 R2 to 2022. For an office move, I deployed
-    VMware vSphere infrastructure, helped configure Fibre Channel switches and coordinated internet
-    procurement.
-- h3: ICT Helpdesk Administrator (volunteer)  |  2017 to 2018
-- p: I supported specialist software and audiovisual equipment, managed access and documented service
-    desk procedures.
-- h2: Education and selected training
-- h3: 'VMware vSphere: Install, Configure, Manage'
-- p: Completed 15 June 2026  |  Lumify Canberra
-- p: 2024  |  Pure Storage FlashArray bootcamp and cyber hygiene training
-- p: 2021  |  Microsoft Security, Compliance, and Identity Fundamentals training
-- p: 2018  |  Certificate III in Information, Digital Media and Technology, Canberra College
+name: Kyle Gary Smith
+email: kyle@kylesmith.au
+website: kylesmith.au
+summary: >-
+  I’m an IT professional with over eight years of experience in desktop support, infrastructure and automation.
+  I work directly with staff to resolve issues and use what I learn to improve systems, automate repetitive tasks
+  and write support guides. My experience spans cloud services, on-premises systems and the applications that connect them.
+skills:
+  ICT support: Level 1 and 2 support for staff and executives, from desktop troubleshooting to incident management and vendor escalation.
+  Endpoint management: Windows deployment, application packaging, patching and mobile device management with Intune and Configuration Manager (SCCM/MECM).
+  Infrastructure: Windows Server, VMware vSphere, Veeam, Azure and Fibre Channel switching.
+  Microsoft 365 and identity: Active Directory, hybrid identity, Exchange, SharePoint and access administration.
+  Security: Privileged access management and control assessments against the Essential Eight and Information Security Manual.
+  Automation: PowerShell scripting for account provisioning, software deployment and system administration.
+  Documentation: Operating procedures, knowledge articles and technical guides for support teams and end users.
+education:
+  - ['15 June 2026', 'VMware vSphere: Install, Configure, Manage', Lumify Canberra]
+  - ['2024', FlashArray Federal Bootcamp, Pure Storage]
+  - ['2024', Cyber Hygiene Improvement Programs (CHIPs) Intro Clinic, '']
+  - ['2021', 'Security, Compliance, and Identity Fundamentals (SC-900T00)', Microsoft]
+  - ['2020', Privileged User Training, ACSC]
+  - ['2018', 'Certificate III in Information, Digital Media and Technology (ICT30115)', Canberra College]
+  - ['2018', Year 12 Certificate, Canberra College]
+award: '2019 - ACIAR “Holding the Fort” award for helping maintain operations throughout the year.'
+jobs:
+  - employer: Office of Parliamentary Counsel (OPC)
+    dates: June 2026 to present
+    role: Senior IT Officer
+    duties:
+      - Provide Level 1 and 2 support for hardware, software, network and system issues across cloud and on-premises environments.
+      - Configure laptops, mobile devices and peripherals, install applications and manage accounts and permissions.
+      - Maintain business applications, including older platforms, and document fixes and update procedures.
+      - Work with vendors and colleagues to resolve incidents and plan upgrades around staff needs.
+  - employer: Australian Centre for International Agricultural Research (ACIAR)
+    dates: Nov 2018 to 2026
+    role: Senior ICT Operations Officer
+    duties:
+      - Provided desktop and executive support, managed accounts and maintained technical procedures and end-user guides.
+      - Managed Windows endpoints with Intune and Configuration Manager, including application deployment, patching and standard operating environments.
+      - Maintained Windows servers for SharePoint, Exchange, finance systems and Active Directory.
+      - Supported virtual infrastructure and backups using VMware vSphere, Veeam and Azure.
+      - Reviewed security controls against the Essential Eight and the Information Security Manual.
+      - Coordinated equipment refreshes, system upgrades and incident resolution with external providers.
+    achievements:
+      - Wrote and deployed over 180 PowerShell scripts. One cut account setup from over two hours to about two minutes by coordinating Active Directory, Exchange and SharePoint.
+      - Upgraded domain controllers from Windows Server 2012 R2 to 2022 and raised the forest functional level from 2008 to 2016.
+      - Automated application patching with Patch My PC and introduced Intune policies for iOS devices.
+      - Led the Zendesk rollout so staff could track support requests from submission to resolution.
+      - Deployed vSphere infrastructure for an office move, helped configure Fibre Channel switches, supported Cisco Webex meeting rooms and phones, and coordinated internet procurement.
+    summary: I started with equipment rollouts and staff training and progressed to Senior ICT Operations Officer. I continued working directly with staff as I took on larger infrastructure and automation projects.
+  - employer: Australian Institute of Aboriginal and Torres Strait Islander Studies (AIATSIS)
+    dates: Sep 2017 to 2018
+    role: ICT Helpdesk Administrator / Volunteer
+    duties:
+      - Provided service desk coverage and logged, tracked and resolved technical issues.
+      - Supported commercial and specialist software, Windows desktops and audiovisual equipment.
+      - Managed system access and helped staff follow ICT policies and procedures.
+      - Developed and maintained standard operating procedures for the support team.
+    summary: I helped maintain the standard desktop environment, including Windows 7 and Office 2013. Supporting staff in person taught me how to explain technical issues clearly and check that a fix worked for the person who needed it.

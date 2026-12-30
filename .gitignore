@@ -1,0 +1,9 @@
+dist/
+.venv/
+__pycache__/
+.env*
+*.docx
+*.pdf
+*.pem
+*.key
+.private/

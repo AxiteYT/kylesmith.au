@@ -1,0 +1,31 @@
+- h1: Kyle Smith
+- address: IT professional  |  kyle@kylesmith.au  |  kylesmith.au
+- p: I have over eight years of experience in IT support and infrastructure. I work directly with
+    staff to resolve issues, automate recurring tasks and write guides that help the next person
+    solve them faster.
+- h2: Experience
+- h3: Senior IT Officer, OPC  |  June 2026 to present
+- p: I provide Level 1 and 2 support across cloud and on-premises systems. I troubleshoot device
+    and network issues, configure laptops and mobile devices, and manage accounts and access permissions.
+- p: I maintain business applications, including older platforms, and document fixes and update procedures.
+    I work with vendors and colleagues to resolve incidents and plan upgrades around staff needs.
+- h3: IT operations and infrastructure  |  November 2018 to 2026
+- p: I started with equipment rollouts and staff training and progressed to Senior ICT Operations
+    Officer. My work included executive support, server administration and endpoint management.
+- p: I wrote and deployed over 180 PowerShell scripts. One cut account setup from over two hours
+    to about two minutes by coordinating Active Directory, Exchange and SharePoint. I also led the
+    Zendesk rollout.
+- p: I built Windows environments with Intune and Configuration Manager, automated application patching,
+    introduced iOS policies and reviewed controls against the Essential Eight.
+- p: I upgraded domain controllers from Windows Server 2012 R2 to 2022. For an office move, I deployed
+    VMware vSphere infrastructure, helped configure Fibre Channel switches and coordinated internet
+    procurement.
+- h3: ICT Helpdesk Administrator (volunteer)  |  2017 to 2018
+- p: I supported specialist software and audiovisual equipment, managed access and documented service
+    desk procedures.
+- h2: Education and selected training
+- h3: 'VMware vSphere: Install, Configure, Manage'
+- p: Completed 15 June 2026  |  Lumify Canberra
+- p: 2024  |  Pure Storage FlashArray bootcamp and cyber hygiene training
+- p: 2021  |  Microsoft Security, Compliance, and Identity Fundamentals training
+- p: 2018  |  Certificate III in Information, Digital Media and Technology, Canberra College

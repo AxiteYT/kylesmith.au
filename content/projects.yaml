@@ -1,0 +1,29 @@
+Projects:
+  open-multichat-rs: A Rust overlay that brings Twitch and YouTube chat into a single
+    transparent OBS browser source. It runs locally and reads public chat without
+    a sign-in.
+  nix-config: My NixOS setup for multiple machines. Shared modules handle common settings,
+    while each machine has its own hardware configuration and choice of features.
+  WorkScripts: PowerShell scripts for routine IT tasks, including updating a Veeam
+    backup job for Exchange Online shared mailboxes.
+  Set-SPOGobalPerms: A PnP PowerShell script for assigning SharePoint Online permission
+    levels to users and groups.
+  phpipam-nix: An early effort to package phpIPAM, an IP address management tool,
+    for NixOS.
+  jailbreak_wiki: A work-in-progress wiki built with Quartz, with notes on PlayStation
+    4 hardware and firmware.
+  kylesmith.au: The source for this site. A static build turns Markdown and YAML into
+    web pages and generates the PDF and Word versions of my résumé.
+Experiments and archives:
+  steamNixBuildFailure: Build artefacts collected while troubleshooting a Steam build
+    failure on NixOS. This is a debugging snapshot, not an installer.
+  newnix: An archived version of my personal NixOS configurations, including machine
+    setup and remote builds.
+Forks:
+  docs: A fork of the Streamer.bot documentation, including guides for Speaker.bot
+    and the Stream Deck plugin.
+  games-standalone: A fork of a collection of installation templates for standalone
+    game servers.
+  nixpkgs: A fork of the upstream Nix package collection and NixOS modules.
+Profile:
+  AxiteYT: The README that appears on my GitHub profile.

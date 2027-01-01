@@ -13,6 +13,7 @@ import markdown
 import yaml
 
 from resume import downloads, web
+from seo import discovery_files, metadata
 
 out = Path("dist")
 content = Path("content")
@@ -23,7 +24,7 @@ back = '<a class="back" href="/">← Home</a>'
 def page(route, title, body):
     html = f"""<!doctype html><html lang="en-AU"><head>
  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
- <title>{escape(title)}</title><link rel="canonical" href="https://kylesmith.au/{route}">
+ <title>{escape(title)}</title>{metadata(route, title, body)}
  <link rel="stylesheet" href="/style.css"></head>{body}</html>"""
     target = out / ((route or "index") + ".html")
     target.parent.mkdir(exist_ok=True, parents=True)
@@ -135,6 +136,7 @@ if __name__ == "__main__":
         "public/github.png",
         "public/youtube.webp",
         "public/_headers",
+        "public/share.png",
         "src/style.css",
         "src/waves.js",
     ]:
@@ -142,6 +144,7 @@ if __name__ == "__main__":
     home()
     resume()
     projects()
+    discovery_files(out)
     (out / "404.html").write_text(
         '<!doctype html><title>Not found</title><a href="/">Return home</a>'
     )

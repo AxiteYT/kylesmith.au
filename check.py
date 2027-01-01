@@ -1,3 +1,4 @@
+import runpy
 from pathlib import Path
 
 import yaml
@@ -5,6 +6,7 @@ from bs4 import BeautifulSoup
 from docx import Document
 from pypdf import PdfReader
 
+runpy.run_path("check_seo.py")
 out = Path("dist")
 assert (out / "index.html").is_file(), "missing generated homepage"
 
